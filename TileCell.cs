@@ -2,15 +2,11 @@ using UnityEngine;
 
 public class TileCell : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    // Grid tells cell what coordinates are
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    public Vector2Int coordinates { get; set; }
+    public Tile tile { get; set; }  // cell tracks what tile is currently on that cell
+
+    public bool empty => tile == null;
+    public bool occupied => tile != null;
 }
