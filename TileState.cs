@@ -1,16 +1,11 @@
 using UnityEngine;
 
+// Scriptable object
+[CreateAssetMenu(menuName = "Tile State")]
+
+// Will define what background/text color a tile has
 public class TileState : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    public Color backgroundColor;
+    public Color textColor;
 }
