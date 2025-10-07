@@ -1,15 +1,19 @@
+using System.Collections;
+using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class Tile : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public TileState state { get; private set; }
+    public TileCell cell { get; private set; }
+    public int number { get; private set; }
+    public bool locked { get; set; }
 
-    // Update is called once per frame
-    void Update()
+    private Image background;
+    private TextMeshProUGUI text;
+
+    private void Awake()
     {
         
     }
