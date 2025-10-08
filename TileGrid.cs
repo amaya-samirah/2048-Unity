@@ -58,8 +58,8 @@ public class TileGrid : MonoBehaviour
         return GetCell(coordinates);
     }
 
-    // Get a tile with no number (so can spawn another tile there)
-    public TileCell GetEmptyCell()
+    // Get a random tile with no number (so can spawn another tile there)
+    public TileCell GetRandomEmptyCell()
     {
         int index = Random.Range(0, cells.Length);
         int startIndex = index;

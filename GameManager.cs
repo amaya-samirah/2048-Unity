@@ -1,15 +1,21 @@
+using TMPro;
 using UnityEngine;
 
 public class GameManager : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public TileBoard board;
+    public CanvasGroup gameOver;
+    public TextMeshProUGUI scoreText;
+    public TextMeshProUGUI highScoreText;
+
+    private int score;
+
+    public void GameOver()
     {
-        
+
     }
 
-    // Update is called once per frame
-    void Update()
+    public void IncreaseScore(int points)
     {
         
     }
