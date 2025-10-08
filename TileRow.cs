@@ -2,15 +2,11 @@ using UnityEngine;
 
 public class TileRow : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    // Tiles in the row
+    public TileCell[] cells { get; private set; }
 
-    // Update is called once per frame
-    void Update()
+    private void Awake()
     {
-        
+        cells = GetComponentsInChildren<TileCell>();
     }
 }
