@@ -43,6 +43,7 @@ public class GameManager : MonoBehaviour
         // Get rid of screen
         gameOver.alpha = 0f;
         gameOver.interactable = false;
+        gameOver.blocksRaycasts = false;
 
         board.ClearBoard();
         board.CreateTile();
@@ -54,6 +55,7 @@ public class GameManager : MonoBehaviour
     {
         board.enabled = false;
         gameOver.interactable = true;
+        gameOver.blocksRaycasts = false;
         StartCoroutine(FadeGameOver(gameOver, 1f, 1f));
     }
 
