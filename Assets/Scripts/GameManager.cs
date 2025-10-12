@@ -36,6 +36,8 @@ public class GameManager : MonoBehaviour
 
     public void NewGame()
     {
+        SelectState();
+        
         // Reset
         SetScore(0);
         highScoreText.text = LoadHighScore().ToString();
@@ -53,6 +55,14 @@ public class GameManager : MonoBehaviour
         board.CreateTile();
         board.CreateTile();
         board.enabled = true;  // enable user inputs
+    }
+
+    private void SelectState()
+    {
+        board.enabled = false;
+        gameStateOptions.interactable = true;
+        gameStateOptions.blocksRaycasts = true;
+        gameStateOptions.alpha = 1f;
     }
 
     public void GameOver()
