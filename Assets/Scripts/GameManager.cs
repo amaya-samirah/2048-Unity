@@ -45,6 +45,10 @@ public class GameManager : MonoBehaviour
         gameOver.interactable = false;
         gameOver.blocksRaycasts = false;
 
+        gameWin.alpha = 0f;
+        gameWin.interactable = false;
+        gameWin.blocksRaycasts = false;
+
         board.ClearBoard();
         board.CreateTile();
         board.CreateTile();
@@ -56,11 +60,19 @@ public class GameManager : MonoBehaviour
         board.enabled = false;
         gameOver.interactable = true;
         gameOver.blocksRaycasts = false;
-        StartCoroutine(FadeGameOver(gameOver, 1f, 1f));
+        StartCoroutine(Fade(gameOver, 1f, 1f));
+    }
+
+    public void GameWin()
+    {
+        board.enable = false;
+        gameWin.interactable = true;
+        gameWin.blocksRaycasts = true;
+        StartCoroutine(Fade(gameWin, 1f, 1f));
     }
 
     // Fade game over screen in/out
-    private IEnumerator FadeGameOver(CanvasGroup canvasGroup, float to, float delay)
+    private IEnumerator Fade(CanvasGroup canvasGroup, float to, float delay)
     {
         yield return new WaitForSeconds(delay);
 
