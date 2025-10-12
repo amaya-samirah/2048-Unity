@@ -19,6 +19,21 @@ public class GameManager : MonoBehaviour
         NewGame();
     }
 
+    // Player clicks a button that decides the game state (i.e. 512, 1026, 2048)
+    public void State256() { ChooseGameState(256); }
+    public void State512() { ChooseGameState(512); }
+    public void State1024() { ChooseGameState(1024); }
+    public void State2048() { ChooseGameState(2048); }
+
+    private void ChooseGameState(int gameState)
+    {
+        this.gameState = gameState;
+        gameStateOptions.alpha = 0f;
+        gameStateOptions.interactable = false;
+        gameStateOptions.blocksRaycasts = false;
+        board.enabled = true;
+    }
+
     public void NewGame()
     {
         // Reset
