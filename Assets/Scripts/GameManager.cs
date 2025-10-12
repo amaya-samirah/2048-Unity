@@ -6,8 +6,11 @@ public class GameManager : MonoBehaviour
 {
     public TileBoard board;
     public CanvasGroup gameOver;
+    public CanvasGroup gameWin;
+    public CanvasGroup gameStateOptions;
     public TextMeshProUGUI scoreText;
     public TextMeshProUGUI highScoreText;
+    public int gameState;
 
     private int score;
 

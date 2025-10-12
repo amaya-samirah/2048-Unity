@@ -11,6 +11,7 @@ public class TileBoard : MonoBehaviour
     private TileGrid grid;
     private List<Tile> tiles;  // list of tiles created on board
     private bool waiting;  // waiting for animation to finish
+    private bool win;
 
     private void Awake()
     {
