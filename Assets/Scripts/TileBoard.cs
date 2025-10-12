@@ -22,6 +22,7 @@ public class TileBoard : MonoBehaviour
     // Clear existing tiles
     public void ClearBoard()
     {
+        win = false;
         foreach (var cell in grid.cells)
         {
             cell.tile = null;
@@ -197,13 +198,32 @@ public class TileBoard : MonoBehaviour
         // Check if player lost
         if (CheckForGameOver())
         {
-            gameManager.GameOver();
+            if (win)
+            {
+                // Pull up gamewin screen
+                gameManager.GameWin();
+            }
+            else
+            {
+                // Pull up gameover screen
+                gameManager.GameOver();
+            }
         }
     }
 
     // Game Over = full board and can't merger
     private bool CheckForGameOver()
     {
+        // Check to see if player won
+        foreach (var tile in tiles)
+        {
+            if (tile.number == gameManager.gameState)
+            {
+                win = true;
+                return true;
+            }
+        }
+
         // Board not full
         if (tiles.Count != grid.size)
         {
