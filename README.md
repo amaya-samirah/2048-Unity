@@ -9,5 +9,7 @@ INSTRUCTIONS:
 - The objective of the game is to get to the 2048 tile (or another number depending on the game mode)
 - If two tiles with the same number are moved next to each other, they will merge and the new tile will be double the previous tiles' number
 
-Demostration video located in Issues tab. Also...
-Link to Demostration Video: https://github.com/SCCapstone/research-amaya-samirah/issues/1
+Demostration video located in Issues tab [#1](https://github.com/amaya-samirah/2048-Unity/issues/1). 
+
+Also...
+[](https://github.com/user-attachments/assets/b29e0590-f86d-495d-b870-6b81491c2235)
